@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato | Nucleo Racing</title>
+    <meta name="description" content="Fale com a Nucleo Racing: pedidos, compatibilidade e suporte técnico.">
+    <meta name="theme-color" content="#1B1F24">
+    <meta property="og:title" content="Contato | Nucleo Racing">
+    <meta property="og:image" content="img/logo.jpg">
+    <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="contato">
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <header data-component="header"></header>
+
+    <main id="conteudo">
+        <section class="page-hero">
+            <div class="container">
+                <ol class="breadcrumb" aria-label="Você está em"><li><a href="index.html">Início</a></li><li>Contato</li></ol>
+                <h1>Contato</h1>
+                <p class="lead">Pedidos, compatibilidade ou suporte técnico. Informe o seu carro para recebermos a pergunta completa.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container contact-grid">
+                <div>
+                    <h2 class="h3">Outros canais</h2>
+                    <div class="channels">
+                        <a class="channel" data-channel="whatsapp" href="#" target="_blank" rel="noopener">
+                            <span><strong>WhatsApp</strong><small>Resposta mais rápida</small></span>
+                            <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                        </a>
+                        <a class="channel" data-channel="email" href="#">
+                            <span><strong>E-mail</strong><small></small></span>
+                            <i class="fas fa-envelope" aria-hidden="true"></i>
+                        </a>
+                        <a class="channel" href="https://www.instagram.com/nucleo_racing/" target="_blank" rel="noopener">
+                            <span><strong>Instagram</strong><small>@nucleo_racing</small></span>
+                            <i class="fab fa-instagram" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <form data-contact novalidate>
+                    <h2 class="h3 mb-5">Enviar mensagem</h2>
+                    <div class="field-row">
+                        <div class="field">
+                            <label for="nome">Nome</label>
+                            <input id="nome" name="nome" type="text" autocomplete="name" required data-msg="Digite seu nome.">
+                            <span class="field-error" aria-live="polite"></span>
+                        </div>
+                        <div class="field">
+                            <label for="email">E-mail</label>
+                            <input id="email" name="email" type="email" autocomplete="email" required data-msg="Digite seu e-mail.">
+                            <span class="field-error" aria-live="polite"></span>
+                        </div>
+                    </div>
+                    <div class="field-row">
+                        <div class="field">
+                            <label for="veiculo">Carro ou projeto <span class="optional">(opcional)</span></label>
+                            <input id="veiculo" name="veiculo" type="text" placeholder="Golf 1.4 TSI 2016, stage 2">
+                        </div>
+                        <div class="field">
+                            <label for="assunto">Assunto</label>
+                            <select id="assunto" name="assunto" required data-msg="Escolha um assunto.">
+                                <option value="">Selecione</option>
+                                <option>Compra de produto</option>
+                                <option>Compatibilidade</option>
+                                <option>Suporte técnico</option>
+                                <option>Parcerias</option>
+                                <option>Outro</option>
+                            </select>
+                            <span class="field-error" aria-live="polite"></span>
+                        </div>
+                    </div>
+                    <div class="field">
+                        <label for="mensagem">Mensagem</label>
+                        <textarea id="mensagem" name="mensagem" rows="6" required data-msg="Escreva sua mensagem."></textarea>
+                        <span class="field-error" aria-live="polite"></span>
+                    </div>
+                    <button class="btn" type="submit">Enviar mensagem</button>
+                    <div class="form-status" data-form-status role="status"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer data-component="footer"></footer>
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | Nucleo Racing</title>
+    <meta name="description" content="Guias sobre OBD2, shift light e leitura de dados do motor para quem acerta o próprio carro.">
+    <meta name="theme-color" content="#1B1F24">
+    <meta property="og:title" content="Blog | Nucleo Racing">
+    <meta property="og:image" content="img/logo.jpg">
+    <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="blog">
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <header data-component="header"></header>
+
+    <main id="conteudo">
+        <section class="page-hero">
+            <div class="container">
+                <ol class="breadcrumb" aria-label="Você está em"><li><a href="index.html">Início</a></li><li>Blog</li></ol>
+                <h1>Blog</h1>
+                <p class="lead">Guias sobre OBD2, shift light e leitura de dados do motor.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="post-list">
+                    <a class="post-row" href="#o-que-e-obd2">
+                        <span class="post-meta">3 min de leitura</span>
+                        <div><h2>O que é OBD2 e o que dá para ler por ela</h2><p class="mt-4">A porta embaixo do painel e por que ela é a forma mais simples de ver os dados do motor.</p></div>
+                        <i class="fas fa-arrow-down" aria-hidden="true"></i>
+                    </a>
+                    <a class="post-row" href="#shift-light">
+                        <span class="post-meta">3 min de leitura</span>
+                        <div><h2>Como escolher o giro do shift light</h2><p class="mt-4">Trocar no limitador nem sempre é o mais rápido. Como achar o ponto de troca do seu motor.</p></div>
+                        <i class="fas fa-arrow-down" aria-hidden="true"></i>
+                    </a>
+                    <a class="post-row" href="#gravacao-de-dados">
+                        <span class="post-meta">4 min de leitura</span>
+                        <div><h2>Gravação de dados: o que olhar depois da passada</h2><p class="mt-4">Três leituras que mostram o que aconteceu com o carro.</p></div>
+                        <i class="fas fa-arrow-down" aria-hidden="true"></i>
+                    </a>
+                </div>
+                <article class="article" id="o-que-e-obd2">
+                    <span class="post-meta">Guia</span>
+                    <h2>O que é OBD2 e o que dá para ler por ela</h2>
+                    <p>OBD2 (On-Board Diagnostics) é o sistema de diagnóstico padronizado dos carros. O conector, de 16 pinos, normalmente fica embaixo do painel, do lado do motorista. É nele que a oficina pluga o scanner para ler códigos de falha.</p>
+                    <p>No Brasil, o padrão é chamado de OBDBr-2 e passou a equipar os carros novos de forma gradual a partir de 2010. Carros vendidos a partir de 2011 já saem de fábrica com ele.</p>
+                    <h3>O que a porta entrega</h3>
+                    <p>A central do motor (ECU) disponibiliza parâmetros em tempo real. Os mais comuns:</p>
+                    <ul>
+                        <li>Rotação do motor e velocidade</li>
+                        <li>Temperatura do líquido de arrefecimento e do ar de admissão</li>
+                        <li>Carga do motor e posição da borboleta</li>
+                        <li>Pressão no coletor, em muitos motores turbo</li>
+                    </ul>
+                    <p>A lista exata muda de carro para carro, porque cada fabricante decide o que enviar. Por isso vale <a href="compatibilidade.html">verificar a compatibilidade</a> do seu modelo.</p>
+                    <h3>Por que ler pela OBD2</h3>
+                    <p>Não é preciso instalar sensores nem cortar o chicote para os dados básicos: o mostrador encaixa na porta e lê o que a central já mede. Para dados que a ECU não envia, como a pressão do turbo em alguns carros, entra um sensor dedicado.</p>
+                    <a class="back" href="#conteudo">Voltar aos guias</a>
+                </article>
+
+                <article class="article" id="shift-light">
+                    <span class="post-meta">Guia</span>
+                    <h2>Como escolher o giro do shift light</h2>
+                    <p>O shift light avisa a hora de trocar de marcha. A pergunta é: em qual giro?</p>
+                    <h3>Não é sempre no limitador</h3>
+                    <p>O melhor ponto de troca é aquele em que, depois de trocar, o carro continua com mais força na roda do que teria na marcha anterior. Em muitos motores, especialmente turbo, a potência cai antes do limitador, e esticar a marcha até o corte faz perder tempo.</p>
+                    <h3>Um jeito prático de achar o ponto</h3>
+                    <ul>
+                        <li>Se você tem o gráfico de dinamômetro do carro, troque um pouco depois do pico de potência, no ponto em que ela começa a cair.</li>
+                        <li>Sem gráfico, grave algumas arrancadas trocando em giros diferentes e compare o tempo entre as mesmas velocidades.</li>
+                        <li>Na pista, configure as luzes para começar a acender algumas centenas de rpm antes, para dar tempo de reagir.</li>
+                    </ul>
+                    <p>No R128T o ponto de troca e a sequência das luzes são ajustados no <a href="download.html">NucleoConnect</a>.</p>
+                    <a class="back" href="#conteudo">Voltar aos guias</a>
+                </article>
+
+                <article class="article" id="gravacao-de-dados">
+                    <span class="post-meta">Guia</span>
+                    <h2>Gravação de dados: o que olhar depois da passada</h2>
+                    <p>Gravar os dados transforma uma sensação ("o carro amoleceu no fim da reta") em algo que dá para medir. Três leituras dizem muito.</p>
+                    <h3>1. Temperatura do motor ao longo da sessão</h3>
+                    <p>Se ela sobe volta após volta e não estabiliza, o arrefecimento não está dando conta. Muitas centrais reduzem o avanço ou a pressão do turbo quando esquenta, e é aí que o carro perde rendimento.</p>
+                    <h3>2. Temperatura do ar de admissão</h3>
+                    <p>Ar quente é menos denso e rende menos potência. Em carros turbo, essa leitura mostra se o intercooler está trabalhando bem depois de passadas seguidas.</p>
+                    <h3>3. Boost contra o giro</h3>
+                    <p>Compare a curva de pressão do turbo entre passadas. Se o boost cai em giro alto ou varia de uma passada para outra, pode haver vazamento, limitação pela temperatura ou ajuste da central.</p>
+                    <p>Dica: anote as condições de cada gravação (temperatura ambiente, combustível, pressão dos pneus). Comparar passadas só faz sentido quando o cenário é parecido.</p>
+                    <a class="back" href="#conteudo">Voltar aos guias</a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer data-component="footer"></footer>
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

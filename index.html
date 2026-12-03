@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nucleo Racing | Mostrador digital OBD2</title>
+    <meta name="description" content="O R128T lê rotação, pressão do turbo e temperaturas direto da central do motor, via OBD2, sem atraso. Shift light configurável e gravação de dados.">
+    <meta name="theme-color" content="#1B1F24">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Nucleo Racing | Mostrador digital OBD2">
+    <meta property="og:description" content="Leitura do motor em tempo real, direto da porta OBD2. Desenvolvido no Brasil.">
+    <meta property="og:image" content="img/logo.jpg">
+    <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="img/logo.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="inicio">
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <header data-component="header"></header>
+
+    <main id="conteudo">
+        <section class="hero">
+            <div class="container">
+                <div>
+                    <h1>Mostrador digital OBD2 para quem acerta o próprio carro.</h1>
+                    <p class="lead">O R128T lê rotação, pressão do turbo e temperaturas direto da central do motor, sem atraso. Tem shift light configurável e grava os dados para você analisar depois.</p>
+                    <div class="hero-actions">
+                        <a class="btn" href="produtos.html">Ver produtos</a>
+                        <a class="btn btn--outline" href="compatibilidade.html">Verificar compatibilidade</a>
+                    </div>
+                    <p class="hero-note">Desenvolvido no Brasil desde 2020. <a href="quem-somos.html">Conheça a Nucleo</a></p>
+                </div>
+
+                <figure class="gauge-device" data-gauge>
+                    <div class="gauge-screen" aria-hidden="true">
+                        <div class="shift-lights"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+                        <div class="gauge-main">
+                            <div><span class="gauge-value" data-rpm>900</span><span class="gauge-unit">rpm</span></div>
+                            <div class="gauge-gear"><small>Marcha</small><b data-gear>1</b></div>
+                        </div>
+                        <div class="gauge-bar"><span data-bar></span></div>
+                        <dl class="gauge-grid">
+                            <div class="gauge-cell"><dt>Boost</dt><dd><span data-boost>0.00</span><small>bar</small></dd></div>
+                            <div class="gauge-cell"><dt>Água</dt><dd><span data-temp>89</span><small>°C</small></dd></div>
+                            <div class="gauge-cell"><dt>Velocidade</dt><dd><span data-speed>0</span><small>km/h</small></dd></div>
+                        </dl>
+                    </div>
+                    <figcaption class="gauge-caption"><span>Simulação da tela do R128T</span><span>Dados ilustrativos</span></figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container split">
+                <div class="sticky">
+                    <h2>R128T</h2>
+                    <p class="lead mt-4">O que o mostrador faz e como ele se conecta ao carro.</p>
+                    <p class="mt-6"><a class="arrow-link" href="mostradores.html">Ver o R128T <i class="fas fa-arrow-right" aria-hidden="true"></i></a></p>
+                </div>
+                <dl class="spec">
+                    <div class="spec-row"><dt>Conexão</dt><dd><strong>Porta OBD2.</strong> Padrão de fábrica nos carros vendidos no Brasil a partir de 2011.</dd></div>
+                    <div class="spec-row"><dt>Leitura</dt><dd><strong>Tempo real</strong>, direto da central do motor. Os parâmetros disponíveis variam por veículo.</dd></div>
+                    <div class="spec-row"><dt>Shift light</dt><dd>Barra de LEDs com ponto de troca configurável e aviso de troca de marcha.</dd></div>
+                    <div class="spec-row"><dt>Gravação de dados</dt><dd>Registro das passadas para análise no NucleoConnect.</dd></div>
+                    <div class="spec-row"><dt>Pressão do turbo</dt><dd>Até 3 bar, com o <a href="acessorios.html">Sensor de Boost</a>.</dd></div>
+                    <div class="spec-row"><dt>Configuração</dt><dd>Telas, alertas e firmware pelo app <a href="download.html">NucleoConnect</a>.</dd></div>
+                    <div class="spec-row"><dt>Instalação</dt><dd>Encaixe na porta OBD2, sem cortar ou emendar fios.</dd></div>
+                </dl>
+            </div>
+        </section>
+
+        <section class="section section--grey">
+            <div class="container">
+                <div class="head">
+                    <h2>Instalação</h2>
+                    <p class="lead">Sem ferramenta e sem mexer na parte elétrica do carro.</p>
+                </div>
+                <ol class="steps">
+                    <li>
+                        <h3>Conecte o cabo na porta OBD2</h3>
+                        <p>Ela fica embaixo do painel, do lado do motorista, na maioria dos carros.</p>
+                    </li>
+                    <li>
+                        <h3>Posicione o mostrador</h3>
+                        <p>Fixe o R128T no suporte, no seu campo de visão, sem atrapalhar a direção.</p>
+                    </li>
+                    <li>
+                        <h3>Configure no NucleoConnect</h3>
+                        <p>Escolha as telas, os alertas e o giro do shift light.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="head">
+                    <h2>Produtos</h2>
+                    <p class="lead"><a class="arrow-link" href="produtos.html">Ver todos os produtos <i class="fas fa-arrow-right" aria-hidden="true"></i></a></p>
+                </div>
+                <div class="product-grid" data-products="featured"></div>
+            </div>
+        </section>
+
+        <section class="section section--dark">
+            <div class="container">
+                <div class="closing">
+                    <div>
+                        <h2>No Instagram</h2>
+                        <p class="lead">Instalações de clientes, track days e lançamentos.</p>
+                    </div>
+                    <a class="btn btn--outline" href="https://www.instagram.com/nucleo_racing/" target="_blank" rel="noopener"><i class="fab fa-instagram" aria-hidden="true"></i> Seguir @nucleo_racing</a>
+                </div>
+                <div data-instagram></div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container closing">
+                <div>
+                    <h2>Antes de comprar, confira se o seu carro é compatível.</h2>
+                    <p class="lead">Leva menos de um minuto: marca, modelo e ano.</p>
+                </div>
+                <a class="btn" href="compatibilidade.html">Verificar compatibilidade</a>
+            </div>
+        </section>
+    </main>
+
+    <footer data-component="footer"></footer>
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

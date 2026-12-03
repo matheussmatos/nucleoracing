@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compatibilidade | Nucleo Racing</title>
+    <meta name="description" content="Veja se o seu carro é compatível com os mostradores Nucleo Racing via OBD2. Informe marca, modelo e ano.">
+    <meta name="theme-color" content="#1B1F24">
+    <meta property="og:title" content="Compatibilidade | Nucleo Racing">
+    <meta property="og:image" content="img/logo.jpg">
+    <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="compatibilidade">
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <header data-component="header"></header>
+
+    <main id="conteudo">
+        <section class="page-hero">
+            <div class="container">
+                <ol class="breadcrumb" aria-label="Você está em"><li><a href="index.html">Início</a></li><li>Compatibilidade</li></ol>
+                <h1>Meu carro é compatível?</h1>
+                <p class="lead">Os mostradores leem os dados pela porta OBD2. Informe o seu carro para ver o resultado.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="checker">
+                    <form class="checker-form" data-checker novalidate>
+                        <div class="field">
+                            <label for="marca">Marca</label>
+                            <input id="marca" name="marca" type="text" autocomplete="off" placeholder="Volkswagen" required data-msg="Digite a marca do carro.">
+                            <span class="field-error" aria-live="polite"></span>
+                        </div>
+                        <div class="field">
+                            <label for="modelo">Modelo</label>
+                            <input id="modelo" name="modelo" type="text" autocomplete="off" placeholder="Golf 1.4 TSI" required data-msg="Digite o modelo.">
+                            <span class="field-error" aria-live="polite"></span>
+                        </div>
+                        <div class="field">
+                            <label for="ano">Ano do modelo</label>
+                            <select id="ano" name="ano" required data-msg="Escolha o ano."></select>
+                            <span class="field-error" aria-live="polite"></span>
+                        </div>
+                        <button class="btn" type="submit">Verificar</button>
+                    </form>
+                    <div class="result" data-result tabindex="-1" aria-live="polite"></div>
+                </div>
+
+                <div class="table-wrap mt-7" data-tested hidden>
+                    <h2 class="h3">Veículos testados pela equipe</h2>
+                    <table class="data-table mt-5">
+                        <thead><tr><th scope="col">Marca</th><th scope="col">Modelo</th><th scope="col">Anos</th><th scope="col">Motor</th><th scope="col">Status</th></tr></thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section--grey">
+            <div class="container split">
+                <div class="sticky">
+                    <h2>Perguntas frequentes</h2>
+                    <p class="lead mt-4">Não encontrou a resposta? <a href="contato.html?assunto=Compatibilidade">Pergunte ao suporte</a>.</p>
+                </div>
+                <div class="faq">
+                    <details>
+                        <summary>O que é a porta OBD2?</summary>
+                        <p>É o conector de diagnóstico do carro, o mesmo que as oficinas usam no scanner. Por ele é possível ler os dados que a central do motor disponibiliza, como rotação, temperaturas e carga.</p>
+                    </details>
+                    <details>
+                        <summary>Onde fica a porta OBD2 no meu carro?</summary>
+                        <p>Na maioria dos carros, embaixo do painel, do lado do motorista, perto dos pedais ou da caixa de fusíveis. Em alguns modelos fica atrás de uma tampa no console. O manual do carro indica o local exato.</p>
+                    </details>
+                    <details>
+                        <summary>Todos os dados aparecem em qualquer carro?</summary>
+                        <p>Não. Cada fabricante define quais dados a central envia pela OBD2. Rotação, velocidade e temperatura do motor estão em praticamente todos; os outros variam por modelo. A pressão do turbo pode ser lida com o Sensor de Boost, independente da central.</p>
+                    </details>
+                    <details>
+                        <summary>A instalação mexe na parte elétrica do carro?</summary>
+                        <p>Não. A conexão é feita na porta OBD2, sem cortar ou emendar fios, e o mostrador pode ser removido a qualquer momento.</p>
+                    </details>
+                    <details>
+                        <summary>Meu carro tem remap ou central programável. Funciona?</summary>
+                        <p>Depende de como a central foi configurada. Envie os detalhes do projeto ao suporte para avaliarmos.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer data-component="footer"></footer>
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
