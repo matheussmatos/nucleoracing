@@ -1,0 +1,17 @@
+# Créditos das fotos
+
+Todas sob a [Licença Unsplash](https://unsplash.com/license): uso comercial
+gratuito, sem atribuição obrigatória. Os créditos ficam aqui por boa prática.
+Troque por fotos próprias da Nucleo (clientes, track days, oficina) assim que possível.
+
+| Arquivo | Fotógrafo | Original |
+|---|---|---|
+| rodovia-noite.jpg, rodovia-noite-960.jpg | Luke Miller | https://unsplash.com/photos/ZG6CgTVo8Jk |
+| volante.jpg | Janosch Jost | https://unsplash.com/photos/oh9FVFAWyvk |
+| pista.jpg | Holden Baxter | https://unsplash.com/photos/OPImR4Sy1dg |
+| turbo.jpg | Daniel Morton-Jones | https://unsplash.com/photos/x-kCw6u8QmQ |
+| mecanico.jpg | Muyenda Burnett | https://unsplash.com/photos/HkUL0I6g-tI |
+| painel-escuro.jpg | Erik Nyberg | https://unsplash.com/photos/UrJDpWnwEj0 |
+| conta-giros.jpg | Obi | https://unsplash.com/photos/05xv0tuIm6M |
+| drift.jpg | Jack Stapleton | https://unsplash.com/photos/mo7Xc2aGpS8 |
+| painel-digital.jpg | Erik Mclean | https://unsplash.com/photos/cnXeOa2qrhM |

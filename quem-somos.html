@@ -21,10 +21,17 @@
 
     <main id="conteudo">
         <section class="page-hero">
-            <div class="container">
-                <ol class="breadcrumb" aria-label="Você está em"><li><a href="index.html">Início</a></li><li>Quem somos</li></ol>
-                <h1>Quem somos</h1>
-                <p class="lead">Desenvolvemos mostradores digitais OBD2 no Brasil desde 2020.</p>
+            <div class="container page-hero-grid">
+                <div class="page-hero-text">
+                    <ol class="breadcrumb" aria-label="Você está em"><li><a href="index.html">Início</a></li><li>Quem somos</li></ol>
+                    <h1>Quem somos</h1>
+                    <p class="lead">Desenvolvemos mostradores digitais OBD2 no Brasil desde 2020.</p>
+                </div>
+                <dl class="hero-stats">
+                    <div><dt>2020</dt><dd>ano em que a Nucleo começou</dd></div>
+                    <div><dt>4</dt><dd>frentes feitas pela equipe: hardware, firmware, app e suporte</dd></div>
+                    <div><dt>BR</dt><dd>desenvolvido no Brasil, para a rua e a pista</dd></div>
+                </dl>
             </div>
         </section>
 
@@ -35,11 +42,37 @@
                     <p>A Nucleo Racing começou em 2020 com um objetivo: ver os dados do motor no momento em que eles acontecem, sem depender de mostradores lentos ou de instalações que exigem cortar o chicote do carro.</p>
                     <p>O resultado é o R128T, um mostrador digital que lê as informações direto da central pela porta OBD2. Ele é usado em carros de rua, projetos turbo e carros de track day.</p>
                     <p>O hardware, o firmware e o app NucleoConnect são desenvolvidos pela nossa equipe. O suporte também: quem responde sua dúvida conhece o produto por dentro.</p>
+                    <ul class="about-facts">
+                        <li><i class="fas fa-plug" aria-hidden="true"></i><span><strong>Plug and play</strong>Instala na porta OBD2, sem cortar fios.</span></li>
+                        <li><i class="fas fa-microchip" aria-hidden="true"></i><span><strong>Projeto próprio</strong>Hardware e firmware da casa.</span></li>
+                        <li><i class="fas fa-rotate" aria-hidden="true"></i><span><strong>Atualizável</strong>Novas funções pelo NucleoConnect.</span></li>
+                        <li><i class="fas fa-headset" aria-hidden="true"></i><span><strong>Suporte direto</strong>Fala com quem desenvolve.</span></li>
+                    </ul>
+                    <div class="btn-row">
+                        <a class="btn" href="produtos.html">Ver produtos</a>
+                        <a class="btn btn--outline" href="contato.html">Falar com a equipe</a>
+                    </div>
                 </div>
-                <div class="about-visual">
-                    <!-- Troque pela foto real da equipe ou da oficina: <img src="img/sobre.jpg" alt="Equipe Nucleo Racing"> -->
-                    <img class="about-mark" src="img/logo.svg" alt="">
+                <figure class="about-visual">
+                    <!-- TODO: trocar pela foto real da equipe ou da oficina da Nucleo -->
+                    <img src="img/fotos/mecanico.jpg" alt="Mecânico trabalhando em um carro de corrida dentro do box" loading="lazy" decoding="async" width="900" height="1260">
+                    <img class="about-badge" src="img/logo.svg" alt="" width="56" height="56">
+                </figure>
+            </div>
+        </section>
+
+        <section class="section section--dark">
+            <div class="container">
+                <div class="head">
+                    <h2>Tudo feito aqui dentro</h2>
+                    <p class="lead">Do circuito ao app, sem terceirizar a parte que importa.</p>
                 </div>
+                <ol class="build-list">
+                    <li><span class="build-num">01</span><h3>Hardware</h3><p>O mostrador, a leitura pela OBD2 e o shift light.</p></li>
+                    <li><span class="build-num">02</span><h3>Firmware</h3><p>O software que roda no R128T, atualizado pelo NucleoConnect.</p></li>
+                    <li><span class="build-num">03</span><h3>NucleoConnect</h3><p>O app para configurar telas, alertas e ler os dados gravados.</p></li>
+                    <li><span class="build-num">04</span><h3>Suporte</h3><p>Quem responde a sua dúvida conhece o produto por dentro.</p></li>
+                </ol>
             </div>
         </section>
 
@@ -54,13 +87,25 @@
             </div>
         </section>
 
-        <section class="section">
-            <div class="container closing">
-                <div>
-                    <h2>Veja os projetos no Instagram.</h2>
-                    <p class="lead">Instalações, track days e lançamentos em @nucleo_racing.</p>
+        <section class="section section--tight">
+            <div class="container cta-pair">
+                <div class="cta-band">
+                    <div class="cta-leds" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+                    <div class="cta-text">
+                        <h2>Quer ver o R128T no seu carro?</h2>
+                        <p>Comece pela compatibilidade ou fale direto com quem desenvolve o produto.</p>
+                    </div>
+                    <div class="cta-actions">
+                        <a class="btn btn--lg" href="produto.html?id=r128t">Conhecer o R128T</a>
+                        <a class="btn btn--lg btn--outline" href="contato.html">Falar com a equipe</a>
+                    </div>
                 </div>
-                <a class="btn" href="https://www.instagram.com/nucleo_racing/" target="_blank" rel="noopener"><i class="fab fa-instagram" aria-hidden="true"></i> Seguir no Instagram</a>
+                <a class="ig-card" href="https://www.instagram.com/nucleo_racing/" target="_blank" rel="noopener">
+                    <span class="ig-icon"><i class="fab fa-instagram" aria-hidden="true"></i></span>
+                    <span class="ig-handle">@nucleo_racing</span>
+                    <span class="ig-text">Instalações, track days e lançamentos.</span>
+                    <span class="arrow-link">Seguir no Instagram <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                </a>
             </div>
         </section>
     </main>

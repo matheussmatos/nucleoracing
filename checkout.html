@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finalizar compra | Nucleo Racing</title>
+    <meta name="description" content="Finalize sua compra na Nucleo Racing.">
+    <meta name="robots" content="noindex">
+    <meta name="theme-color" content="#1B1F24">
+    <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="checkout">
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <header data-component="header"></header>
+
+    <main id="conteudo" class="checkout">
+        <div class="container">
+            <div class="empty-state empty-state--page" data-co-empty hidden>
+                <span class="cart-empty-icon"><i class="fas fa-bag-shopping" aria-hidden="true"></i></span>
+                <h1 class="h2">Seu carrinho está vazio</h1>
+                <p>Adicione um produto para finalizar a compra.</p>
+                <a class="btn" href="produtos.html">Ver produtos</a>
+            </div>
+
+            <div class="checkout-grid" data-co>
+                <div class="checkout-main">
+                    <h1 class="checkout-title">Finalizar compra</h1>
+
+                    <ol class="stepper" data-stepper aria-label="Etapas da compra">
+                        <li><button type="button" data-goto="dados"><span class="stepper-dot"><b>1</b><i class="fas fa-check" aria-hidden="true"></i></span><span class="stepper-label">Seus dados</span></button></li>
+                        <li><button type="button" data-goto="entrega"><span class="stepper-dot"><b>2</b><i class="fas fa-check" aria-hidden="true"></i></span><span class="stepper-label">Entrega</span></button></li>
+                        <li><button type="button" data-goto="pagamento"><span class="stepper-dot"><b>3</b><i class="fas fa-check" aria-hidden="true"></i></span><span class="stepper-label">Pagamento</span></button></li>
+                        <li><button type="button" data-goto="revisao"><span class="stepper-dot"><b>4</b><i class="fas fa-check" aria-hidden="true"></i></span><span class="stepper-label">Revisão</span></button></li>
+                    </ol>
+
+                    <!-- 1. Dados -->
+                    <form class="co-step" data-step="dados" novalidate aria-labelledby="t-dados" hidden>
+                        <h2 id="t-dados" class="co-step-title" tabindex="-1">Seus dados</h2>
+                        <p class="co-step-lead">Para enviar a confirmação do pedido e emitir a nota fiscal.</p>
+                        <div class="field">
+                            <label for="co-email">E-mail</label>
+                            <input id="co-email" name="email" type="email" autocomplete="email" inputmode="email" required data-msg="Digite seu e-mail." placeholder="nome@email.com">
+                            <span class="field-error" aria-live="polite"></span>
+                        </div>
+                        <div class="field">
+                            <label for="co-nome">Nome completo</label>
+                            <input id="co-nome" name="nome" type="text" autocomplete="name" required data-msg="Digite seu nome completo.">
+                            <span class="field-error" aria-live="polite"></span>
+                        </div>
+                        <div class="field-row">
+                            <div class="field">
+                                <label for="co-cpf">CPF</label>
+                                <input id="co-cpf" name="cpf" type="text" inputmode="numeric" autocomplete="off" placeholder="000.000.000-00" data-mask="cpf" data-validate="cpf" required data-msg="Digite seu CPF.">
+                                <span class="field-error" aria-live="polite"></span>
+                            </div>
+                            <div class="field">
+                                <label for="co-tel">Celular</label>
+                                <input id="co-tel" name="telefone" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="(00) 00000-0000" data-mask="phone" data-validate="phone" required data-msg="Digite seu celular com DDD.">
+                                <span class="field-error" aria-live="polite"></span>
+                            </div>
+                        </div>
+                        <div class="co-actions">
+                            <button class="btn btn--lg" type="submit">Continuar para entrega <i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+                        </div>
+                    </form>
+
+                    <!-- 2. Entrega -->
+                    <form class="co-step" data-step="entrega" novalidate aria-labelledby="t-entrega" hidden>
+                        <h2 id="t-entrega" class="co-step-title" tabindex="-1">Entrega</h2>
+                        <p class="co-step-lead">Digite o CEP. Preenchemos o endereço para você.</p>
+                        <div class="field field--cep">
+                            <label for="co-cep">CEP</label>
+                            <div class="input-status">
+                                <input id="co-cep" name="cep" type="text" inputmode="numeric" autocomplete="postal-code" placeholder="00000-000" data-mask="cep" data-validate="cep" required data-msg="Digite o CEP de entrega.">
+                                <span class="spinner" data-cep-loading hidden aria-hidden="true"></span>
+                            </div>
+                            <span class="field-error" aria-live="polite"></span>
+                            <a class="small-link" href="https://buscacepinter.correios.com.br/app/endereco/index.php" target="_blank" rel="noopener">Não sei meu CEP</a>
+                        </div>
+                        <p class="co-hint" data-cep-hint aria-live="polite"></p>
+
+                        <div class="co-address" data-address hidden>
+                            <div class="field">
+                                <label for="co-rua">Endereço</label>
+                                <input id="co-rua" name="rua" type="text" autocomplete="address-line1" required data-msg="Digite a rua ou avenida.">
+                                <span class="field-error" aria-live="polite"></span>
+                            </div>
+                            <div class="field-row field-row--num">
+                                <div class="field">
+                                    <label for="co-numero">Número</label>
+                                    <input id="co-numero" name="numero" type="text" inputmode="numeric" required data-msg="Digite o número (ou S/N).">
+                                    <span class="field-error" aria-live="polite"></span>
+                                </div>
+                                <div class="field">
+                                    <label for="co-comp">Complemento <span class="optional">(opcional)</span></label>
+                                    <input id="co-comp" name="complemento" type="text" autocomplete="address-line2" placeholder="Apto, bloco, referência">
+                                </div>
+                            </div>
+                            <div class="field">
+                                <label for="co-bairro">Bairro</label>
+                                <input id="co-bairro" name="bairro" type="text" required data-msg="Digite o bairro.">
+                                <span class="field-error" aria-live="polite"></span>
+                            </div>
+                            <div class="field-row field-row--city">
+                                <div class="field">
+                                    <label for="co-cidade">Cidade</label>
+                                    <input id="co-cidade" name="cidade" type="text" autocomplete="address-level2" required data-msg="Digite a cidade.">
+                                    <span class="field-error" aria-live="polite"></span>
+                                </div>
+                                <div class="field">
+                                    <label for="co-uf">Estado</label>
+                                    <select id="co-uf" name="uf" autocomplete="address-level1" required data-msg="Escolha o estado."></select>
+                                    <span class="field-error" aria-live="polite"></span>
+                                </div>
+                            </div>
+
+                            <fieldset class="choice-group" data-ship-choice>
+                                <legend>Forma de entrega</legend>
+                                <div class="choices" data-ship-opts></div>
+                                <p class="co-hint">Valores e prazos estimados.</p>
+                                <span class="field-error" data-ship-error aria-live="polite"></span>
+                            </fieldset>
+                        </div>
+
+                        <div class="co-actions">
+                            <button class="btn btn--ghost" type="button" data-back><i class="fas fa-arrow-left" aria-hidden="true"></i> Voltar</button>
+                            <button class="btn btn--lg" type="submit">Continuar para pagamento <i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+                        </div>
+                    </form>
+
+                    <!-- 3. Pagamento -->
+                    <form class="co-step" data-step="pagamento" novalidate aria-labelledby="t-pagamento" hidden>
+                        <h2 id="t-pagamento" class="co-step-title" tabindex="-1">Pagamento</h2>
+                        <p class="co-step-lead">Escolha como prefere pagar.</p>
+
+                        <fieldset class="choice-group">
+                            <legend class="visually-hidden">Forma de pagamento</legend>
+                            <div class="choices" data-pay-opts>
+                                <label class="choice">
+                                    <input type="radio" name="metodo" value="pix">
+                                    <span class="choice-body">
+                                        <span class="choice-title"><i class="fas fa-bolt" aria-hidden="true"></i> Pix <span class="tag tag--ok" data-pix-tag></span></span>
+                                        <span class="choice-desc">Aprovação na hora. O código Pix aparece depois que você confirmar o pedido.</span>
+                                    </span>
+                                    <strong class="choice-price" data-pay-price="pix"></strong>
+                                </label>
+                                <label class="choice">
+                                    <input type="radio" name="metodo" value="cartao">
+                                    <span class="choice-body">
+                                        <span class="choice-title"><i class="fas fa-credit-card" aria-hidden="true"></i> Cartão de crédito</span>
+                                        <span class="choice-desc" data-card-desc></span>
+                                    </span>
+                                    <strong class="choice-price" data-pay-price="cartao"></strong>
+                                </label>
+                                <div class="choice-extra" data-card-extra hidden>
+                                    <div class="field">
+                                        <label for="co-parcelas">Parcelas</label>
+                                        <select id="co-parcelas" name="parcelas"></select>
+                                    </div>
+                                    <p class="co-hint"><i class="fas fa-lock" aria-hidden="true"></i> Os dados do cartão são pedidos só no pagamento, depois da confirmação do pedido.</p>
+                                </div>
+                                <label class="choice">
+                                    <input type="radio" name="metodo" value="boleto">
+                                    <span class="choice-body">
+                                        <span class="choice-title"><i class="fas fa-barcode" aria-hidden="true"></i> Boleto bancário</span>
+                                        <span class="choice-desc">Compensação em até 3 dias úteis. O pedido é enviado após a confirmação do pagamento.</span>
+                                    </span>
+                                    <strong class="choice-price" data-pay-price="boleto"></strong>
+                                </label>
+                            </div>
+                        </fieldset>
+
+                        <div class="co-actions">
+                            <button class="btn btn--ghost" type="button" data-back><i class="fas fa-arrow-left" aria-hidden="true"></i> Voltar</button>
+                            <button class="btn btn--lg" type="submit">Revisar pedido <i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+                        </div>
+                    </form>
+
+                    <!-- 4. Revisão -->
+                    <section class="co-step" data-step="revisao" aria-labelledby="t-revisao" hidden>
+                        <h2 id="t-revisao" class="co-step-title" tabindex="-1">Revise seu pedido</h2>
+                        <p class="co-step-lead">Confira tudo antes de confirmar.</p>
+                        <div class="review" data-review></div>
+                        <div class="field mt-6">
+                            <label for="co-obs">Observações <span class="optional">(opcional)</span></label>
+                            <textarea id="co-obs" name="obs" rows="3" placeholder="Algo que devemos saber sobre o pedido ou o seu carro?"></textarea>
+                        </div>
+                        <div class="co-actions">
+                            <button class="btn btn--ghost" type="button" data-back><i class="fas fa-arrow-left" aria-hidden="true"></i> Voltar</button>
+                            <button class="btn btn--lg btn--confirm" type="button" data-confirm>
+                                <span class="spinner spinner--light" aria-hidden="true"></span><span data-confirm-label>Confirmar pedido</span>
+                            </button>
+                        </div>
+                    </section>
+
+                    <!-- Pedido confirmado -->
+                    <section class="co-step co-done" data-step="confirmado" aria-labelledby="t-done" hidden>
+                        <svg class="done-check" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24"/><path d="M15 27l7 7 15-16"/></svg>
+                        <h2 id="t-done" class="co-step-title" tabindex="-1">Pedido confirmado</h2>
+                        <p class="co-step-lead" data-done-lead></p>
+                        <div class="notice">
+                            <i class="fas fa-circle-info" aria-hidden="true"></i>
+                            <div>
+                                <strong>Próximo passo: pagamento</strong>
+                                <p>O pagamento online está em fase final de integração. Nenhum valor foi cobrado e o seu carrinho continua salvo neste navegador.</p>
+                            </div>
+                        </div>
+                        <div class="co-actions co-actions--start">
+                            <a class="btn" href="index.html">Voltar para a loja</a>
+                            <button class="btn btn--outline" type="button" data-goto-review>Revisar pedido</button>
+                        </div>
+                    </section>
+                </div>
+
+                <aside class="checkout-summary" aria-label="Resumo do pedido">
+                    <button type="button" class="summary-toggle" aria-expanded="false" aria-controls="summary-body">
+                        <span><i class="fas fa-bag-shopping" aria-hidden="true"></i> <span data-sum-toggle-label>Ver resumo</span> <i class="fas fa-chevron-down" aria-hidden="true"></i></span>
+                        <strong data-sum-total-mobile></strong>
+                    </button>
+                    <div class="summary-body" id="summary-body">
+                        <div class="summary-head">
+                            <h2 class="summary-title">Resumo do pedido</h2>
+                            <button type="button" class="link-btn" data-cart-open>Editar</button>
+                        </div>
+                        <ul class="summary-items" data-sum-items></ul>
+
+                        <form class="coupon" data-coupon novalidate hidden>
+                            <div class="field">
+                                <label for="co-cupom">Cupom de desconto</label>
+                                <div class="input-group">
+                                    <input id="co-cupom" name="cupom" type="text" autocomplete="off" placeholder="Digite o código">
+                                    <button class="btn btn--outline" type="submit">Aplicar</button>
+                                </div>
+                                <span class="field-error" aria-live="polite"></span>
+                            </div>
+                        </form>
+
+                        <dl class="summary-totals" data-sum-totals></dl>
+                        <p class="summary-terms" data-sum-terms></p>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <footer data-component="footer"></footer>
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+    <script src="checkout.js"></script>
+</body>
+</html>

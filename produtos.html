@@ -21,27 +21,50 @@
 
     <main id="conteudo">
         <section class="page-hero">
-            <div class="container">
-                <ol class="breadcrumb" aria-label="Você está em"><li><a href="index.html">Início</a></li><li>Produtos</li></ol>
-                <h1>Produtos</h1>
-                <p class="lead">O mostrador e os acessórios para montar o seu setup.</p>
+            <div class="container page-hero-grid">
+                <div class="page-hero-text">
+                    <ol class="breadcrumb" aria-label="Você está em"><li><a href="index.html">Início</a></li><li>Produtos</li></ol>
+                    <h1>Produtos</h1>
+                    <p class="lead">O mostrador e os acessórios para montar o seu setup.</p>
+                </div>
+                <dl class="hero-stats">
+                    <div><dt><span data-product-count>4</span></dt><dd>produtos entre mostradores e acessórios</dd></div>
+                    <div><dt><span data-store="descontoPix">5</span>%</dt><dd>de desconto pagando no Pix</dd></div>
+                    <div><dt><span data-store="parcelasSemJuros">10</span>x</dt><dd>sem juros no cartão de crédito</dd></div>
+                </dl>
             </div>
         </section>
 
+        <section class="trust-bar" data-trust aria-label="Vantagens da loja"></section>
+
         <section class="section">
             <div class="container">
-                <div class="filters" data-filters role="group" aria-label="Filtrar por categoria"></div>
+                <div class="catalog-bar">
+                    <div class="filters" data-filters role="group" aria-label="Filtrar por categoria"></div>
+                    <div class="catalog-tools">
+                        <span class="catalog-count" data-catalog-count aria-live="polite"></span>
+                        <label class="sort"><span>Ordenar por</span>
+                            <select data-sort></select>
+                        </label>
+                    </div>
+                </div>
                 <div class="product-grid" data-products="all" aria-live="polite"></div>
             </div>
         </section>
 
-        <section class="section section--grey">
-            <div class="container closing">
-                <div>
-                    <h2>Confira se o seu carro é compatível.</h2>
-                    <p class="lead">O que aparece no mostrador depende do que a central do carro envia pela OBD2.</p>
+        <section class="section section--tight">
+            <div class="container">
+                <div class="cta-band">
+                    <div class="cta-leds" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+                    <div class="cta-text">
+                        <h2>Confira se o seu carro é compatível.</h2>
+                        <p>O que aparece no mostrador depende do que a central do carro envia pela OBD2.</p>
+                    </div>
+                    <div class="cta-actions">
+                        <a class="btn btn--lg" href="compatibilidade.html">Verificar compatibilidade</a>
+                        <a class="btn btn--lg btn--outline" href="contato.html?assunto=Compra%20de%20produto">Falar com o suporte</a>
+                    </div>
                 </div>
-                <a class="btn" href="compatibilidade.html">Verificar compatibilidade</a>
             </div>
         </section>
     </main>

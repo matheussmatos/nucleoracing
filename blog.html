@@ -18,13 +18,22 @@
 <body data-page="blog">
     <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
     <header data-component="header"></header>
+    <div class="read-progress" aria-hidden="true"></div>
 
     <main id="conteudo">
         <section class="page-hero">
-            <div class="container">
-                <ol class="breadcrumb" aria-label="Você está em"><li><a href="index.html">Início</a></li><li>Blog</li></ol>
-                <h1>Blog</h1>
-                <p class="lead">Guias sobre OBD2, shift light e leitura de dados do motor.</p>
+            <div class="container page-hero-grid">
+                <div class="page-hero-text">
+                    <ol class="breadcrumb" aria-label="Você está em"><li><a href="index.html">Início</a></li><li>Blog</li></ol>
+                    <h1>Blog</h1>
+                    <p class="lead">Guias sobre OBD2, shift light e leitura de dados do motor.</p>
+                </div>
+                <nav class="hero-topics" aria-label="Temas dos guias">
+                    <span class="hero-topics-title">Temas</span>
+                    <a href="#o-que-e-obd2"><span>OBD2</span><i class="fas fa-arrow-down" aria-hidden="true"></i></a>
+                    <a href="#shift-light"><span>Shift light</span><i class="fas fa-arrow-down" aria-hidden="true"></i></a>
+                    <a href="#gravacao-de-dados"><span>Gravação de dados</span><i class="fas fa-arrow-down" aria-hidden="true"></i></a>
+                </nav>
             </div>
         </section>
 
@@ -32,24 +41,25 @@
             <div class="container">
                 <div class="post-list">
                     <a class="post-row" href="#o-que-e-obd2">
-                        <span class="post-meta">3 min de leitura</span>
-                        <div><h2>O que é OBD2 e o que dá para ler por ela</h2><p class="mt-4">A porta embaixo do painel e por que ela é a forma mais simples de ver os dados do motor.</p></div>
+                        <span class="post-thumb"><img src="img/fotos/painel-escuro.jpg" alt="" loading="lazy" decoding="async" width="1000" height="667"></span>
+                        <div><span class="post-meta">3 min de leitura</span><h2>O que é OBD2 e o que dá para ler por ela</h2><p class="mt-4">A porta embaixo do painel e por que ela é a forma mais simples de ver os dados do motor.</p></div>
                         <i class="fas fa-arrow-down" aria-hidden="true"></i>
                     </a>
                     <a class="post-row" href="#shift-light">
-                        <span class="post-meta">3 min de leitura</span>
-                        <div><h2>Como escolher o giro do shift light</h2><p class="mt-4">Trocar no limitador nem sempre é o mais rápido. Como achar o ponto de troca do seu motor.</p></div>
+                        <span class="post-thumb"><img src="img/fotos/conta-giros.jpg" alt="" loading="lazy" decoding="async" width="1000" height="750"></span>
+                        <div><span class="post-meta">3 min de leitura</span><h2>Como escolher o giro do shift light</h2><p class="mt-4">Trocar no limitador nem sempre é o mais rápido. Como achar o ponto de troca do seu motor.</p></div>
                         <i class="fas fa-arrow-down" aria-hidden="true"></i>
                     </a>
                     <a class="post-row" href="#gravacao-de-dados">
-                        <span class="post-meta">4 min de leitura</span>
-                        <div><h2>Gravação de dados: o que olhar depois da passada</h2><p class="mt-4">Três leituras que mostram o que aconteceu com o carro.</p></div>
+                        <span class="post-thumb"><img src="img/fotos/drift.jpg" alt="" loading="lazy" decoding="async" width="900" height="1260" style="object-position: 50% 72%"></span>
+                        <div><span class="post-meta">4 min de leitura</span><h2>Gravação de dados: o que olhar depois da passada</h2><p class="mt-4">Três leituras que mostram o que aconteceu com o carro.</p></div>
                         <i class="fas fa-arrow-down" aria-hidden="true"></i>
                     </a>
                 </div>
                 <article class="article" id="o-que-e-obd2">
                     <span class="post-meta">Guia</span>
                     <h2>O que é OBD2 e o que dá para ler por ela</h2>
+                    <figure class="article-cover"><img src="img/fotos/painel-escuro.jpg" alt="Painel de instrumentos de um carro no escuro, com o conta-giros aceso" loading="lazy" decoding="async" width="1000" height="667"></figure>
                     <p>OBD2 (On-Board Diagnostics) é o sistema de diagnóstico padronizado dos carros. O conector, de 16 pinos, normalmente fica embaixo do painel, do lado do motorista. É nele que a oficina pluga o scanner para ler códigos de falha.</p>
                     <p>No Brasil, o padrão é chamado de OBDBr-2 e passou a equipar os carros novos de forma gradual a partir de 2010. Carros vendidos a partir de 2011 já saem de fábrica com ele.</p>
                     <h3>O que a porta entrega</h3>
@@ -69,6 +79,7 @@
                 <article class="article" id="shift-light">
                     <span class="post-meta">Guia</span>
                     <h2>Como escolher o giro do shift light</h2>
+                    <figure class="article-cover"><img src="img/fotos/conta-giros.jpg" alt="Conta-giros e velocímetro analógicos no painel de um carro" loading="lazy" decoding="async" width="1000" height="750"></figure>
                     <p>O shift light avisa a hora de trocar de marcha. A pergunta é: em qual giro?</p>
                     <h3>Não é sempre no limitador</h3>
                     <p>O melhor ponto de troca é aquele em que, depois de trocar, o carro continua com mais força na roda do que teria na marcha anterior. Em muitos motores, especialmente turbo, a potência cai antes do limitador, e esticar a marcha até o corte faz perder tempo.</p>
@@ -85,6 +96,7 @@
                 <article class="article" id="gravacao-de-dados">
                     <span class="post-meta">Guia</span>
                     <h2>Gravação de dados: o que olhar depois da passada</h2>
+                    <figure class="article-cover"><img src="img/fotos/drift.jpg" alt="Carro de corrida contornando uma curva no autódromo" loading="lazy" decoding="async" width="900" height="1260" style="object-position: 50% 72%"></figure>
                     <p>Gravar os dados transforma uma sensação ("o carro amoleceu no fim da reta") em algo que dá para medir. Três leituras dizem muito.</p>
                     <h3>1. Temperatura do motor ao longo da sessão</h3>
                     <p>Se ela sobe volta após volta e não estabiliza, o arrefecimento não está dando conta. Muitas centrais reduzem o avanço ou a pressão do turbo quando esquenta, e é aí que o carro perde rendimento.</p>
