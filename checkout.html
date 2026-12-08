@@ -2,17 +2,28 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <title>Finalizar compra | Nucleo Racing</title>
     <meta name="description" content="Finalize sua compra na Nucleo Racing.">
-    <meta name="robots" content="noindex">
+    <meta name="robots" content="noindex, nofollow">
     <meta name="theme-color" content="#1B1F24">
+    <meta name="color-scheme" content="light">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Nucleo Racing">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:title" content="Finalizar compra | Nucleo Racing">
+    <meta property="og:description" content="Finalize sua compra na Nucleo Racing.">
+    <meta property="og:image" content="https://www.nucleoracing.com.br/img/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" href="img/logo.svg" type="image/svg+xml">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="img/icons/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="img/icons/apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
+    <link rel="preload" href="assets/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/icons.css">
 </head>
 <body data-page="checkout">
     <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
@@ -21,21 +32,25 @@
     <main id="conteudo" class="checkout">
         <div class="container">
             <div class="empty-state empty-state--page" data-co-empty hidden>
-                <span class="cart-empty-icon"><i class="fas fa-bag-shopping" aria-hidden="true"></i></span>
+                <span class="cart-empty-icon"><i class="i i-bag-shopping" aria-hidden="true"></i></span>
                 <h1 class="h2">Seu carrinho está vazio</h1>
                 <p>Adicione um produto para finalizar a compra.</p>
-                <a class="btn" href="produtos.html">Ver produtos</a>
+                <div class="btn-row">
+                    <a class="btn" href="produto.html?id=r128t">Conhecer o R128T</a>
+                    <a class="btn btn--outline" href="produtos.html">Ver todos os produtos</a>
+                </div>
             </div>
 
             <div class="checkout-grid" data-co>
                 <div class="checkout-main">
                     <h1 class="checkout-title">Finalizar compra</h1>
+                    <p class="co-demo" data-co-demo hidden><i class="i i-circle-info" aria-hidden="true"></i><span><strong>Loja em pré-lançamento.</strong> Este checkout é uma demonstração: você pode percorrer todas as etapas, mas nenhum pedido é enviado e nenhum valor é cobrado. Os dados ficam só neste navegador e somem ao fechar a aba.</span></p>
 
                     <ol class="stepper" data-stepper aria-label="Etapas da compra">
-                        <li><button type="button" data-goto="dados"><span class="stepper-dot"><b>1</b><i class="fas fa-check" aria-hidden="true"></i></span><span class="stepper-label">Seus dados</span></button></li>
-                        <li><button type="button" data-goto="entrega"><span class="stepper-dot"><b>2</b><i class="fas fa-check" aria-hidden="true"></i></span><span class="stepper-label">Entrega</span></button></li>
-                        <li><button type="button" data-goto="pagamento"><span class="stepper-dot"><b>3</b><i class="fas fa-check" aria-hidden="true"></i></span><span class="stepper-label">Pagamento</span></button></li>
-                        <li><button type="button" data-goto="revisao"><span class="stepper-dot"><b>4</b><i class="fas fa-check" aria-hidden="true"></i></span><span class="stepper-label">Revisão</span></button></li>
+                        <li><button type="button" data-goto="dados"><span class="stepper-dot" aria-hidden="true"><b>1</b><i class="i i-check" aria-hidden="true"></i></span><span class="stepper-label">Seus dados</span><span class="visually-hidden" data-step-status></span></button></li>
+                        <li><button type="button" data-goto="entrega"><span class="stepper-dot" aria-hidden="true"><b>2</b><i class="i i-check" aria-hidden="true"></i></span><span class="stepper-label">Entrega</span><span class="visually-hidden" data-step-status></span></button></li>
+                        <li><button type="button" data-goto="pagamento"><span class="stepper-dot" aria-hidden="true"><b>3</b><i class="i i-check" aria-hidden="true"></i></span><span class="stepper-label">Pagamento</span><span class="visually-hidden" data-step-status></span></button></li>
+                        <li><button type="button" data-goto="revisao"><span class="stepper-dot" aria-hidden="true"><b>4</b><i class="i i-check" aria-hidden="true"></i></span><span class="stepper-label">Revisão</span><span class="visually-hidden" data-step-status></span></button></li>
                     </ol>
 
                     <!-- 1. Dados -->
@@ -60,12 +75,13 @@
                             </div>
                             <div class="field">
                                 <label for="co-tel">Celular</label>
-                                <input id="co-tel" name="telefone" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="(00) 00000-0000" data-mask="phone" data-validate="phone" required data-msg="Digite seu celular com DDD.">
+                                <input id="co-tel" name="telefone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(00) 00000-0000" data-mask="phone" data-validate="phone" required data-msg="Digite seu celular com DDD.">
                                 <span class="field-error" aria-live="polite"></span>
                             </div>
                         </div>
+                        <p class="form-privacy"><i class="i i-lock" aria-hidden="true"></i><span>Pedimos o CPF para emitir a nota fiscal. Seus dados são tratados conforme a <a href="politica-de-privacidade.html" target="_blank" rel="noopener">Política de Privacidade</a>.</span></p>
                         <div class="co-actions">
-                            <button class="btn btn--lg" type="submit">Continuar para entrega <i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+                            <button class="btn btn--lg" type="submit">Continuar para entrega <i class="i i-arrow-right" aria-hidden="true"></i></button>
                         </div>
                     </form>
 
@@ -128,8 +144,8 @@
                         </div>
 
                         <div class="co-actions">
-                            <button class="btn btn--ghost" type="button" data-back><i class="fas fa-arrow-left" aria-hidden="true"></i> Voltar</button>
-                            <button class="btn btn--lg" type="submit">Continuar para pagamento <i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+                            <button class="btn btn--ghost" type="button" data-back><i class="i i-arrow-left" aria-hidden="true"></i> Voltar</button>
+                            <button class="btn btn--lg" type="submit">Continuar para pagamento <i class="i i-arrow-right" aria-hidden="true"></i></button>
                         </div>
                     </form>
 
@@ -144,7 +160,7 @@
                                 <label class="choice">
                                     <input type="radio" name="metodo" value="pix">
                                     <span class="choice-body">
-                                        <span class="choice-title"><i class="fas fa-bolt" aria-hidden="true"></i> Pix <span class="tag tag--ok" data-pix-tag></span></span>
+                                        <span class="choice-title"><i class="i i-pix" aria-hidden="true"></i> Pix <span class="tag tag--ok" data-pix-tag></span></span>
                                         <span class="choice-desc">Aprovação na hora. O código Pix aparece depois que você confirmar o pedido.</span>
                                     </span>
                                     <strong class="choice-price" data-pay-price="pix"></strong>
@@ -152,7 +168,7 @@
                                 <label class="choice">
                                     <input type="radio" name="metodo" value="cartao">
                                     <span class="choice-body">
-                                        <span class="choice-title"><i class="fas fa-credit-card" aria-hidden="true"></i> Cartão de crédito</span>
+                                        <span class="choice-title"><i class="i i-credit-card" aria-hidden="true"></i> Cartão de crédito</span>
                                         <span class="choice-desc" data-card-desc></span>
                                     </span>
                                     <strong class="choice-price" data-pay-price="cartao"></strong>
@@ -162,12 +178,12 @@
                                         <label for="co-parcelas">Parcelas</label>
                                         <select id="co-parcelas" name="parcelas"></select>
                                     </div>
-                                    <p class="co-hint"><i class="fas fa-lock" aria-hidden="true"></i> Os dados do cartão são pedidos só no pagamento, depois da confirmação do pedido.</p>
+                                    <p class="co-hint"><i class="i i-lock" aria-hidden="true"></i> Os dados do cartão são pedidos só no ambiente seguro do meio de pagamento, depois da confirmação do pedido. Este site nunca recebe o número do seu cartão.</p>
                                 </div>
                                 <label class="choice">
                                     <input type="radio" name="metodo" value="boleto">
                                     <span class="choice-body">
-                                        <span class="choice-title"><i class="fas fa-barcode" aria-hidden="true"></i> Boleto bancário</span>
+                                        <span class="choice-title"><i class="i i-barcode" aria-hidden="true"></i> Boleto bancário</span>
                                         <span class="choice-desc">Compensação em até 3 dias úteis. O pedido é enviado após a confirmação do pagamento.</span>
                                     </span>
                                     <strong class="choice-price" data-pay-price="boleto"></strong>
@@ -176,8 +192,8 @@
                         </fieldset>
 
                         <div class="co-actions">
-                            <button class="btn btn--ghost" type="button" data-back><i class="fas fa-arrow-left" aria-hidden="true"></i> Voltar</button>
-                            <button class="btn btn--lg" type="submit">Revisar pedido <i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+                            <button class="btn btn--ghost" type="button" data-back><i class="i i-arrow-left" aria-hidden="true"></i> Voltar</button>
+                            <button class="btn btn--lg" type="submit">Revisar pedido <i class="i i-arrow-right" aria-hidden="true"></i></button>
                         </div>
                     </form>
 
@@ -186,12 +202,25 @@
                         <h2 id="t-revisao" class="co-step-title" tabindex="-1">Revise seu pedido</h2>
                         <p class="co-step-lead">Confira tudo antes de confirmar.</p>
                         <div class="review" data-review></div>
-                        <div class="field mt-6">
-                            <label for="co-obs">Observações <span class="optional">(opcional)</span></label>
-                            <textarea id="co-obs" name="obs" rows="3" placeholder="Algo que devemos saber sobre o pedido ou o seu carro?"></textarea>
+                        <div class="review-items">
+                            <h3>Itens do pedido</h3>
+                            <ul class="summary-items" data-review-items></ul>
+                        </div>
+                        <div data-review-form>
+                            <div class="field mt-6">
+                                <label for="co-obs">Observações <span class="optional">(opcional)</span></label>
+                                <textarea id="co-obs" name="obs" rows="3" placeholder="Algo que devemos saber sobre o pedido ou o seu carro?"></textarea>
+                            </div>
+                            <div class="review-accept">
+                                <div class="check">
+                                    <input type="checkbox" id="co-aceite" name="aceite" required data-msg="Para continuar, aceite os Termos de Uso e a Política de Privacidade.">
+                                    <label for="co-aceite">Li e aceito os <a href="termos-de-uso.html" target="_blank" rel="noopener">Termos de Uso</a>, a <a href="politica-de-privacidade.html" target="_blank" rel="noopener">Política de Privacidade</a> e a <a href="trocas-e-garantia.html" target="_blank" rel="noopener">Política de Trocas e Garantia</a>.</label>
+                                    <span class="field-error" aria-live="polite"></span>
+                                </div>
+                            </div>
                         </div>
                         <div class="co-actions">
-                            <button class="btn btn--ghost" type="button" data-back><i class="fas fa-arrow-left" aria-hidden="true"></i> Voltar</button>
+                            <button class="btn btn--ghost" type="button" data-back><i class="i i-arrow-left" aria-hidden="true"></i> Voltar</button>
                             <button class="btn btn--lg btn--confirm" type="button" data-confirm>
                                 <span class="spinner spinner--light" aria-hidden="true"></span><span data-confirm-label>Confirmar pedido</span>
                             </button>
@@ -201,13 +230,16 @@
                     <!-- Pedido confirmado -->
                     <section class="co-step co-done" data-step="confirmado" aria-labelledby="t-done" hidden>
                         <svg class="done-check" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24"/><path d="M15 27l7 7 15-16"/></svg>
-                        <h2 id="t-done" class="co-step-title" tabindex="-1">Pedido confirmado</h2>
+                        <p class="done-number">Pedido <strong data-done-number></strong></p>
+                        <h2 id="t-done" class="co-step-title" tabindex="-1" data-done-title>Pedido recebido</h2>
                         <p class="co-step-lead" data-done-lead></p>
-                        <div class="notice">
-                            <i class="fas fa-circle-info" aria-hidden="true"></i>
+                        <ul class="summary-items" data-done-items></ul>
+                        <div class="notice notice--info" data-co-demo hidden>
+                            <i class="i i-circle-info" aria-hidden="true"></i>
                             <div>
-                                <strong>Próximo passo: pagamento</strong>
-                                <p>O pagamento online está em fase final de integração. Nenhum valor foi cobrado e o seu carrinho continua salvo neste navegador.</p>
+                                <strong>Isto foi uma demonstração</strong>
+                                <p>As vendas online ainda não estão ativas: nenhum pedido foi enviado, nenhum valor foi cobrado e o seu carrinho continua salvo neste navegador. Para comprar agora, mande o pedido para a equipe.</p>
+                                <a class="btn btn--sm" href="contato.html?assunto=Compra%20de%20produto" data-done-talk>Enviar pedido para a equipe <i class="i i-arrow-right" aria-hidden="true"></i></a>
                             </div>
                         </div>
                         <div class="co-actions co-actions--start">
@@ -219,7 +251,7 @@
 
                 <aside class="checkout-summary" aria-label="Resumo do pedido">
                     <button type="button" class="summary-toggle" aria-expanded="false" aria-controls="summary-body">
-                        <span><i class="fas fa-bag-shopping" aria-hidden="true"></i> <span data-sum-toggle-label>Ver resumo</span> <i class="fas fa-chevron-down" aria-hidden="true"></i></span>
+                        <span><i class="i i-bag-shopping" aria-hidden="true"></i> <span data-sum-toggle-label>Ver resumo</span> <i class="i i-chevron-down" aria-hidden="true"></i></span>
                         <strong data-sum-total-mobile></strong>
                     </button>
                     <div class="summary-body" id="summary-body">
@@ -242,6 +274,11 @@
 
                         <dl class="summary-totals" data-sum-totals></dl>
                         <p class="summary-terms" data-sum-terms></p>
+                        <ul class="summary-assure">
+                            <li><i class="i i-lock" aria-hidden="true"></i>Dados protegidos e nunca vendidos</li>
+                            <li><i class="i i-rotate-left" aria-hidden="true"></i><span><span data-store="diasArrependimento">7</span> dias para desistir · <a href="trocas-e-garantia.html" target="_blank" rel="noopener">Trocas e garantia</a></span></li>
+                            <li><i class="i i-headset" aria-hidden="true"></i>Suporte de quem desenvolve o produto</li>
+                        </ul>
                     </div>
                 </aside>
             </div>
@@ -249,8 +286,9 @@
     </main>
 
     <footer data-component="footer"></footer>
-    <script src="data.js"></script>
-    <script src="script.js"></script>
-    <script src="checkout.js"></script>
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/consent.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/checkout.js"></script>
 </body>
 </html>

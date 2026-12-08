@@ -2,18 +2,29 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Compatibilidade | Nucleo Racing</title>
-    <meta name="description" content="Veja se o seu carro é compatível com os mostradores Nucleo Racing via OBD2. Informe marca, modelo e ano.">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Compatibilidade | Meu carro tem OBD2? | Nucleo Racing</title>
+    <meta name="description" content="Veja se o seu carro é compatível com os mostradores Nucleo Racing via OBD2. Informe marca, modelo e ano e saiba onde fica a porta OBD2.">
+    <link rel="canonical" href="https://www.nucleoracing.com.br/compatibilidade.html">
     <meta name="theme-color" content="#1B1F24">
-    <meta property="og:title" content="Compatibilidade | Nucleo Racing">
-    <meta property="og:image" content="img/logo.jpg">
+    <meta name="color-scheme" content="light">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Nucleo Racing">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:title" content="Compatibilidade | Meu carro tem OBD2? | Nucleo Racing">
+    <meta property="og:description" content="Veja se o seu carro é compatível com os mostradores Nucleo Racing via OBD2. Informe marca, modelo e ano e saiba onde fica a porta OBD2.">
+    <meta property="og:url" content="https://www.nucleoracing.com.br/compatibilidade.html">
+    <meta property="og:image" content="https://www.nucleoracing.com.br/img/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" href="img/logo.svg" type="image/svg+xml">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="img/icons/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="img/icons/apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
+    <link rel="preload" href="assets/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/icons.css">
 </head>
 <body data-page="compatibilidade">
     <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
@@ -23,7 +34,7 @@
         <section class="page-hero">
             <div class="container page-hero-grid">
                 <div class="page-hero-text">
-                    <ol class="breadcrumb" aria-label="Você está em"><li><a href="index.html">Início</a></li><li>Compatibilidade</li></ol>
+                    <ol class="breadcrumb" aria-label="Você está em"><li><a href="index.html">Início</a></li><li aria-current="page">Compatibilidade</li></ol>
                     <h1>Meu carro é compatível?</h1>
                     <p class="lead">Os mostradores leem os dados pela porta OBD2. Informe o seu carro para ver o resultado.</p>
                 </div>
@@ -38,7 +49,7 @@
         <section class="section">
             <div class="container">
                 <div class="checker">
-                    <form class="checker-form" data-checker novalidate>
+                    <form class="checker-form" data-checker novalidate aria-label="Verificar compatibilidade">
                         <div class="field">
                             <label for="marca">Marca</label>
                             <input id="marca" name="marca" type="text" autocomplete="off" placeholder="Volkswagen" required data-msg="Digite a marca do carro.">
@@ -54,9 +65,10 @@
                             <select id="ano" name="ano" required data-msg="Escolha o ano."></select>
                             <span class="field-error" aria-live="polite"></span>
                         </div>
-                        <button class="btn" type="submit">Verificar</button>
+                        <button class="btn" type="submit"><i class="i i-magnifying-glass" aria-hidden="true"></i> Verificar</button>
                     </form>
                     <div class="result" data-result tabindex="-1" aria-live="polite"></div>
+                    <p class="form-privacy"><i class="i i-lock" aria-hidden="true"></i><span>A verificação acontece no seu navegador. Marca, modelo e ano não são enviados nem guardados.</span></p>
                 </div>
 
                 <div class="table-wrap mt-7" data-tested hidden>
@@ -72,7 +84,7 @@
         <section class="section pt-0">
             <div class="container media-split">
                 <figure class="media-split-img">
-                    <img src="img/fotos/painel-digital.jpg" alt="Painel de um carro com conta-giros e tela digital" loading="lazy" decoding="async" width="1100" height="735">
+                    <img src="img/fotos/painel-digital.webp" alt="Painel de um carro com conta-giros e tela digital" loading="lazy" decoding="async" width="1100" height="735">
                 </figure>
                 <div>
                     <h2>Onde fica a porta OBD2</h2>
@@ -113,13 +125,18 @@
                         <summary>Meu carro tem remap ou central programável. Funciona?</summary>
                         <p>Depende de como a central foi configurada. Envie os detalhes do projeto ao suporte para avaliarmos.</p>
                     </details>
+                    <details>
+                        <summary>E se não funcionar no meu carro?</summary>
+                        <p>Você tem <span data-store="diasArrependimento">7</span> dias, a partir do recebimento, para desistir da compra com reembolso integral. Veja a <a href="trocas-e-garantia.html">política de trocas e garantia</a>.</p>
+                    </details>
                 </div>
             </div>
         </section>
     </main>
 
     <footer data-component="footer"></footer>
-    <script src="data.js"></script>
-    <script src="script.js"></script>
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/consent.js"></script>
+    <script src="assets/js/main.js"></script>
 </body>
 </html>

@@ -2,18 +2,29 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <title>Download e NucleoConnect | Nucleo Racing</title>
     <meta name="description" content="Baixe o NucleoConnect, o firmware do R128T e o manual de instalação.">
+    <link rel="canonical" href="https://www.nucleoracing.com.br/download.html">
     <meta name="theme-color" content="#1B1F24">
+    <meta name="color-scheme" content="light">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Nucleo Racing">
+    <meta property="og:locale" content="pt_BR">
     <meta property="og:title" content="Download e NucleoConnect | Nucleo Racing">
-    <meta property="og:image" content="img/logo.jpg">
+    <meta property="og:description" content="Baixe o NucleoConnect, o firmware do R128T e o manual de instalação.">
+    <meta property="og:url" content="https://www.nucleoracing.com.br/download.html">
+    <meta property="og:image" content="https://www.nucleoracing.com.br/img/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" href="img/logo.svg" type="image/svg+xml">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="img/icons/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="img/icons/apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
+    <link rel="preload" href="assets/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/icons.css">
 </head>
 <body data-page="download">
     <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
@@ -23,12 +34,12 @@
         <section class="page-hero">
             <div class="container page-hero-grid">
                 <div class="page-hero-text">
-                    <ol class="breadcrumb" aria-label="Você está em"><li><a href="index.html">Início</a></li><li>Download</li></ol>
+                    <ol class="breadcrumb" aria-label="Você está em"><li><a href="index.html">Início</a></li><li aria-current="page">Download</li></ol>
                     <h1>Download</h1>
                     <p class="lead">O app NucleoConnect, o firmware do R128T e os manuais.</p>
                 </div>
                 <div class="hero-card hero-card--dark">
-                    <span class="hero-card-icon"><i class="fas fa-desktop" aria-hidden="true"></i></span>
+                    <span class="hero-card-icon"><i class="i i-desktop" aria-hidden="true"></i></span>
                     <strong>NucleoConnect</strong>
                     <p>O app que configura o R128T e mostra os dados que ele gravou.</p>
                     <ul class="chips chips--dark"><li>Telas</li><li>Alertas</li><li>Shift light</li><li>Dados gravados</li><li>Firmware</li></ul>
@@ -38,6 +49,7 @@
 
         <section class="section">
             <div class="container">
+                <h2 class="visually-hidden">Arquivos para download</h2>
                 <div class="download-list" data-downloads></div>
             </div>
         </section>
@@ -47,7 +59,7 @@
                 <div class="sticky">
                     <h2>Atualizar o firmware</h2>
                     <p class="lead mt-4">Com o carro desligado. Não desconecte o mostrador durante a atualização.</p>
-                    <p class="mt-6"><a class="arrow-link" href="contato.html?assunto=Suporte%20com%20NucleoConnect">Precisa de ajuda? Fale com o suporte <i class="fas fa-arrow-right" aria-hidden="true"></i></a></p>
+                    <p class="mt-6"><a class="arrow-link" href="contato.html?assunto=Suporte%20com%20NucleoConnect">Precisa de ajuda? Fale com o suporte <i class="i i-arrow-right" aria-hidden="true"></i></a></p>
                 </div>
                 <!-- TODO: confirmar os passos com o procedimento real -->
                 <ol class="ordered-steps">
@@ -61,7 +73,8 @@
     </main>
 
     <footer data-component="footer"></footer>
-    <script src="data.js"></script>
-    <script src="script.js"></script>
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/consent.js"></script>
+    <script src="assets/js/main.js"></script>
 </body>
 </html>
